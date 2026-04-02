@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://pqfewmi6vtnf"
-path="res://.godot/imported/mod_image.png-879bd57f0dfa9ae5471005a6bb5f303c.ctex"
+path="res://.godot/imported/mod_image.png-33ce22185b911ea0becf4ce8fc9debc3.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://DisableMainMenuMusic/mod_image.png"
-dest_files=["res://.godot/imported/mod_image.png-879bd57f0dfa9ae5471005a6bb5f303c.ctex"]
+dest_files=["res://.godot/imported/mod_image.png-33ce22185b911ea0becf4ce8fc9debc3.ctex"]
 
 [params]
 
