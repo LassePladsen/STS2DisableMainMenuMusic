@@ -1,11 +1,11 @@
 {
   "id": "ToggleMainMenuMusic",
-  "name": "Toggle Main Menu Music",
+  "name": "Disable Main Menu Music",
   "author": "Lasse Pladsen",
-  "description": "Easily toggle the looping main menu music off and on",
+  "description": "Disables the looping main menu music by default, with an optional ModConfig toggle",
   "version": "v1.0.0",
   "has_pck": true,
   "has_dll": true,
-  "dependencies": ["ModConfig"],
+  "dependencies": [],
   "affects_gameplay": false
 }

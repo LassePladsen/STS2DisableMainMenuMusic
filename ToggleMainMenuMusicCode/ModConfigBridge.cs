@@ -106,8 +106,8 @@ internal static class ModConfigBridge
                 registerMethod.Invoke(null, new object[]
                 {
                     MainFile.ModId,
-                    "Toggle Main Menu Music",
-                    new Dictionary<string, string> { ["en"] = "Toggle Main Menu Music" },
+                    "Disable Main Menu Music",
+                    new Dictionary<string, string> { ["en"] = "Disable Main Menu Music" },
                     entries,
                 });
             }
@@ -116,7 +116,7 @@ internal static class ModConfigBridge
                 registerMethod.Invoke(null, new object[]
                 {
                     MainFile.ModId,
-                    "Toggle Main Menu Music",
+                    "Disable Main Menu Music",
                     entries,
                 });
             }
