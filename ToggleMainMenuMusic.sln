@@ -1,0 +1,19 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToggleMainMenuMusic", "ToggleMainMenuMusic.csproj", "{CCED5576-6F74-442F-8904-CB4A11AACAED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		ExportDebug|Any CPU = ExportDebug|Any CPU
+		ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CCED5576-6F74-442F-8904-CB4A11AACAED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCED5576-6F74-442F-8904-CB4A11AACAED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCED5576-6F74-442F-8904-CB4A11AACAED}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{CCED5576-6F74-442F-8904-CB4A11AACAED}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{CCED5576-6F74-442F-8904-CB4A11AACAED}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{CCED5576-6F74-442F-8904-CB4A11AACAED}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal
