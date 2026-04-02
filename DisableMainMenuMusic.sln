@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToggleMainMenuMusic", "ToggleMainMenuMusic.csproj", "{CCED5576-6F74-442F-8904-CB4A11AACAED}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DisableMainMenuMusic", "DisableMainMenuMusic.csproj", "{CCED5576-6F74-442F-8904-CB4A11AACAED}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

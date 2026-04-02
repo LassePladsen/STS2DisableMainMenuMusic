@@ -82,15 +82,15 @@
     <ItemGroup>
         <PackageReference Include="Krafs.Publicizer" Version="2.3.0" PrivateAssets="All"/>
         <PackageReference Include="Alchyr.Sts2.ModAnalyzers" Version="*"/>
-        <AdditionalFiles Include="ToggleMainMenuMusic/localization/**/*.json"/> <!-- Used by analyzer -->
+        <AdditionalFiles Include="DisableMainMenuMusic/localization/**/*.json"/> <!-- Used by analyzer -->
     </ItemGroup>
 
     <ItemGroup>
-        <Compile Remove="ToggleMainMenuMusic/**"/>
+        <Compile Remove="DisableMainMenuMusic/**"/>
         <Compile Remove="materials/**"/>
         <Compile Remove="shaders/**"/>
         <Compile Remove="images/**"/>
-        <EmbeddedResource Remove="ToggleMainMenuMusic/**"/>
+        <EmbeddedResource Remove="DisableMainMenuMusic/**"/>
         <EmbeddedResource Remove="materials/**"/>
         <EmbeddedResource Remove="shaders/**"/>
         <EmbeddedResource Remove="images/**"/>
@@ -98,9 +98,9 @@
 
     <ItemGroup>
         <None Include=".gitignore"/>
-        <None Include="ToggleMainMenuMusic.json"/>
+        <None Include="DisableMainMenuMusic.json"/>
         <None Include="project.godot"/>
-        <None Include="ToggleMainMenuMusic/**"/>
+        <None Include="DisableMainMenuMusic/**"/>
     </ItemGroup>
 
     <Target Name="CheckDependencyPaths">
@@ -115,7 +115,7 @@
     <Target Name="CopyToModsFolderOnBuild" AfterTargets="PostBuildEvent">
         <Message Text="Copying .dll and manifest to mods folder." Importance="high"/>
         <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModsPath)$(MSBuildProjectName)/"/>
-        <Copy SourceFiles="ToggleMainMenuMusic.json" DestinationFolder="$(ModsPath)$(MSBuildProjectName)/"/>
+        <Copy SourceFiles="DisableMainMenuMusic.json" DestinationFolder="$(ModsPath)$(MSBuildProjectName)/"/>
     </Target>
 
     <Target Name="GodotPublish" AfterTargets="Publish" Condition="'$(GodotPath)' != '' and Exists('$(GodotPath)') and '$(IsInnerGodotExport)' != 'true'">

@@ -10,7 +10,7 @@ metadata={
 
 [deps]
 
-source_file="res://ToggleMainMenuMusic/mod_image.png"
+source_file="res://DisableMainMenuMusic/mod_image.png"
 dest_files=["res://.godot/imported/mod_image.png-879bd57f0dfa9ae5471005a6bb5f303c.ctex"]
 
 [params]

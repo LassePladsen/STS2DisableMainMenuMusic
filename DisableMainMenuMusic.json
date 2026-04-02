@@ -1,5 +1,5 @@
 {
-  "id": "ToggleMainMenuMusic",
+  "id": "DisableMainMenuMusic",
   "name": "Disable Main Menu Music",
   "author": "Lasse Pladsen",
   "description": "Disables the looping main menu music by default, with an optional ModConfig toggle",

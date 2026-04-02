@@ -10,13 +10,13 @@ config_version=5
 
 [application]
 
-config/name="ToggleMainMenuMusic"
+config/name="DisableMainMenuMusic"
 config/features=PackedStringArray("4.5", "C#", "Mobile")
 config/icon="res://icon.svg"
 
 [dotnet]
 
-project/assembly_name="ToggleMainMenuMusic"
+project/assembly_name="DisableMainMenuMusic"
 
 [rendering]
 

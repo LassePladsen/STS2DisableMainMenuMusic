@@ -4,7 +4,7 @@ using System.Reflection;
 using Godot;
 using HarmonyLib;
 
-namespace ToggleMainMenuMusic.ToggleMainMenuMusicCode;
+namespace DisableMainMenuMusic.DisableMainMenuMusicCode;
 
 internal static class MainMenuMusicPatches
 {

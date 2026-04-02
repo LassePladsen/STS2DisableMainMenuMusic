@@ -4,7 +4,7 @@ using System.Linq;
 using System.Reflection;
 using Godot;
 
-namespace ToggleMainMenuMusic.ToggleMainMenuMusicCode;
+namespace DisableMainMenuMusic.DisableMainMenuMusicCode;
 
 internal static class ModConfigBridge
 {
@@ -17,6 +17,8 @@ internal static class ModConfigBridge
     private static Type? _entryType;
     private static Type? _configTypeEnum;
 
+    // ModConfig is optional. If it is installed we register a toggle so players
+    // can re-enable main menu music; otherwise the default disabled behavior stays on.
     internal static void DeferredRegister()
     {
         if (Engine.GetMainLoop() is not SceneTree tree)
